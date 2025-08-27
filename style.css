@@ -1,0 +1,83 @@
+
+ * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .container {
+          display: flex;
+          background: linear-gradient(135deg, pink, lightblue);
+          min-height: 100vh;
+          padding: 10px;
+        }
+
+        .temperature {
+            min-height: 40vh;
+          text-align: center;
+          font-weight: bold;
+          
+          background-image: url("https://pin.dekhnews.com/wp-content/uploads/2019/09/pink-background.jpeg");
+          max-width: 540px;
+          width: 100%;
+          margin: 100px auto 10px;
+          padding: 40px 30px 70px;
+          border-radius: 10px;
+          border: 2px solid black;
+          box-shadow: 6px 6px 5px grey;
+        }
+.temperature h3{
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: underline;
+}
+        .row {
+          display: flex;
+          background: white;
+          justify-content: center;
+          align-items: center;
+          border-radius: 30px;
+          padding: 5px;
+          margin-bottom: 25px;
+        }
+
+        input {
+          flex: 1;
+          border: none;
+          outline: none;
+          background: white;
+          padding: 10px;
+          font-size: 14px;
+          border-radius: 20px;
+          gap: 10px;
+          font-size: 1rem;
+
+        }
+
+        .button {
+          border: none;
+          outline: none;
+          padding: 10px 20px;
+          cursor: pointer;
+          background: #ff5945;
+          color: white;
+          border-radius: 20px;
+          margin-left: 10px;
+          transition: 0.3s;
+        }
+
+        .button:hover {
+          background: #e14b3a;
+        }
+        .result{
+          background-color: white;
+          font-weight: 20px;
+          border-radius: 20px;
+        height:50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+        .result:hover {
+          background: #e14b3a;
+        }
